@@ -1,0 +1,821 @@
+{
+  "dataset": "food-101",
+  "foods": [
+    {
+      "id": "apple_pie",
+      "name": "Apple Pie",
+      "food101_class": "apple_pie",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "baby_back_ribs",
+      "name": "Baby Back Ribs",
+      "food101_class": "baby_back_ribs",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "baklava",
+      "name": "Baklava",
+      "food101_class": "baklava",
+      "kcal_per_100g": 420,
+      "standard_serving_grams": 80,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "beef_carpaccio",
+      "name": "Beef Carpaccio",
+      "food101_class": "beef_carpaccio",
+      "kcal_per_100g": 160,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.95
+    },
+    {
+      "id": "beef_tartare",
+      "name": "Beef Tartare",
+      "food101_class": "beef_tartare",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "beet_salad",
+      "name": "Beet Salad",
+      "food101_class": "beet_salad",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "beignets",
+      "name": "Beignets",
+      "food101_class": "beignets",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "bibimbap",
+      "name": "Bibimbap",
+      "food101_class": "bibimbap",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "bread_pudding",
+      "name": "Bread Pudding",
+      "food101_class": "bread_pudding",
+      "kcal_per_100g": 270,
+      "standard_serving_grams": 90,
+      "density_g_per_cm3": 0.4
+    },
+    {
+      "id": "breakfast_burrito",
+      "name": "Breakfast Burrito",
+      "food101_class": "breakfast_burrito",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "bruschetta",
+      "name": "Bruschetta",
+      "food101_class": "bruschetta",
+      "kcal_per_100g": 270,
+      "standard_serving_grams": 90,
+      "density_g_per_cm3": 0.4
+    },
+    {
+      "id": "caesar_salad",
+      "name": "Caesar Salad",
+      "food101_class": "caesar_salad",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "cannoli",
+      "name": "Cannoli",
+      "food101_class": "cannoli",
+      "kcal_per_100g": 420,
+      "standard_serving_grams": 80,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "caprese_salad",
+      "name": "Caprese Salad",
+      "food101_class": "caprese_salad",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "carrot_cake",
+      "name": "Carrot Cake",
+      "food101_class": "carrot_cake",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "ceviche",
+      "name": "Ceviche",
+      "food101_class": "ceviche",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "cheesecake",
+      "name": "Cheesecake",
+      "food101_class": "cheesecake",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "cheese_plate",
+      "name": "Cheese Plate",
+      "food101_class": "cheese_plate",
+      "kcal_per_100g": 350,
+      "standard_serving_grams": 100,
+      "density_g_per_cm3": 0.9
+    },
+    {
+      "id": "chicken_curry",
+      "name": "Chicken Curry",
+      "food101_class": "chicken_curry",
+      "kcal_per_100g": 210,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.85
+    },
+    {
+      "id": "chicken_quesadilla",
+      "name": "Chicken Quesadilla",
+      "food101_class": "chicken_quesadilla",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "chicken_wings",
+      "name": "Chicken Wings",
+      "food101_class": "chicken_wings",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "chocolate_cake",
+      "name": "Chocolate Cake",
+      "food101_class": "chocolate_cake",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "chocolate_mousse",
+      "name": "Chocolate Mousse",
+      "food101_class": "chocolate_mousse",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "churros",
+      "name": "Churros",
+      "food101_class": "churros",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "clam_chowder",
+      "name": "Clam Chowder",
+      "food101_class": "clam_chowder",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "club_sandwich",
+      "name": "Club Sandwich",
+      "food101_class": "club_sandwich",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "crab_cakes",
+      "name": "Crab Cakes",
+      "food101_class": "crab_cakes",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "creme_brulee",
+      "name": "Creme Brulee",
+      "food101_class": "creme_brulee",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "croque_madame",
+      "name": "Croque Madame",
+      "food101_class": "croque_madame",
+      "kcal_per_100g": 220,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "cup_cakes",
+      "name": "Cup Cakes",
+      "food101_class": "cup_cakes",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "deviled_eggs",
+      "name": "Deviled Eggs",
+      "food101_class": "deviled_eggs",
+      "kcal_per_100g": 210,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.85
+    },
+    {
+      "id": "donuts",
+      "name": "Donuts",
+      "food101_class": "donuts",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "dumplings",
+      "name": "Dumplings",
+      "food101_class": "dumplings",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "edamame",
+      "name": "Edamame",
+      "food101_class": "edamame",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "eggs_benedict",
+      "name": "Eggs Benedict",
+      "food101_class": "eggs_benedict",
+      "kcal_per_100g": 210,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.85
+    },
+    {
+      "id": "escargots",
+      "name": "Escargots",
+      "food101_class": "escargots",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "falafel",
+      "name": "Falafel",
+      "food101_class": "falafel",
+      "kcal_per_100g": 220,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "filet_mignon",
+      "name": "Filet Mignon",
+      "food101_class": "filet_mignon",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "fish_and_chips",
+      "name": "Fish And Chips",
+      "food101_class": "fish_and_chips",
+      "kcal_per_100g": 230,
+      "standard_serving_grams": 190,
+      "density_g_per_cm3": 0.8
+    },
+    {
+      "id": "foie_gras",
+      "name": "Foie Gras",
+      "food101_class": "foie_gras",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "french_fries",
+      "name": "French Fries",
+      "food101_class": "french_fries",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "french_onion_soup",
+      "name": "French Onion Soup",
+      "food101_class": "french_onion_soup",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "french_toast",
+      "name": "French Toast",
+      "food101_class": "french_toast",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "fried_calamari",
+      "name": "Fried Calamari",
+      "food101_class": "fried_calamari",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "fried_rice",
+      "name": "Fried Rice",
+      "food101_class": "fried_rice",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "frozen_yogurt",
+      "name": "Frozen Yogurt",
+      "food101_class": "frozen_yogurt",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "garlic_bread",
+      "name": "Garlic Bread",
+      "food101_class": "garlic_bread",
+      "kcal_per_100g": 270,
+      "standard_serving_grams": 90,
+      "density_g_per_cm3": 0.4
+    },
+    {
+      "id": "gnocchi",
+      "name": "Gnocchi",
+      "food101_class": "gnocchi",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "greek_salad",
+      "name": "Greek Salad",
+      "food101_class": "greek_salad",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "grilled_cheese_sandwich",
+      "name": "Grilled Cheese Sandwich",
+      "food101_class": "grilled_cheese_sandwich",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "grilled_salmon",
+      "name": "Grilled Salmon",
+      "food101_class": "grilled_salmon",
+      "kcal_per_100g": 220,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "guacamole",
+      "name": "Guacamole",
+      "food101_class": "guacamole",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "gyoza",
+      "name": "Gyoza",
+      "food101_class": "gyoza",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "food101_class": "hamburger",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "hot_and_sour_soup",
+      "name": "Hot And Sour Soup",
+      "food101_class": "hot_and_sour_soup",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "hot_dog",
+      "name": "Hot Dog",
+      "food101_class": "hot_dog",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "huevos_rancheros",
+      "name": "Huevos Rancheros",
+      "food101_class": "huevos_rancheros",
+      "kcal_per_100g": 210,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.85
+    },
+    {
+      "id": "hummus",
+      "name": "Hummus",
+      "food101_class": "hummus",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "ice_cream",
+      "name": "Ice Cream",
+      "food101_class": "ice_cream",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    },
+    {
+      "id": "lasagna",
+      "name": "Lasagna",
+      "food101_class": "lasagna",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "lobster_bisque",
+      "name": "Lobster Bisque",
+      "food101_class": "lobster_bisque",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "lobster_roll_sandwich",
+      "name": "Lobster Roll Sandwich",
+      "food101_class": "lobster_roll_sandwich",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "macaroni_and_cheese",
+      "name": "Macaroni And Cheese",
+      "food101_class": "macaroni_and_cheese",
+      "kcal_per_100g": 350,
+      "standard_serving_grams": 100,
+      "density_g_per_cm3": 0.9
+    },
+    {
+      "id": "macarons",
+      "name": "Macarons",
+      "food101_class": "macarons",
+      "kcal_per_100g": 420,
+      "standard_serving_grams": 80,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "miso_soup",
+      "name": "Miso Soup",
+      "food101_class": "miso_soup",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "mussels",
+      "name": "Mussels",
+      "food101_class": "mussels",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "nachos",
+      "name": "Nachos",
+      "food101_class": "nachos",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "omelette",
+      "name": "Omelette",
+      "food101_class": "omelette",
+      "kcal_per_100g": 210,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.85
+    },
+    {
+      "id": "onion_rings",
+      "name": "Onion Rings",
+      "food101_class": "onion_rings",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "oysters",
+      "name": "Oysters",
+      "food101_class": "oysters",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "pad_thai",
+      "name": "Pad Thai",
+      "food101_class": "pad_thai",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "paella",
+      "name": "Paella",
+      "food101_class": "paella",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "food101_class": "pancakes",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "panna_cotta",
+      "name": "Panna Cotta",
+      "food101_class": "panna_cotta",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "peking_duck",
+      "name": "Peking Duck",
+      "food101_class": "peking_duck",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "pho",
+      "name": "Pho",
+      "food101_class": "pho",
+      "kcal_per_100g": 75,
+      "standard_serving_grams": 280,
+      "density_g_per_cm3": 1.0
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "food101_class": "pizza",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "pork_chop",
+      "name": "Pork Chop",
+      "food101_class": "pork_chop",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "poutine",
+      "name": "Poutine",
+      "food101_class": "poutine",
+      "kcal_per_100g": 290,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "prime_rib",
+      "name": "Prime Rib",
+      "food101_class": "prime_rib",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "pulled_pork_sandwich",
+      "name": "Pulled Pork Sandwich",
+      "food101_class": "pulled_pork_sandwich",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen",
+      "food101_class": "ramen",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "ravioli",
+      "name": "Ravioli",
+      "food101_class": "ravioli",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "red_velvet_cake",
+      "name": "Red Velvet Cake",
+      "food101_class": "red_velvet_cake",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "risotto",
+      "name": "Risotto",
+      "food101_class": "risotto",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "food101_class": "samosa",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "sashimi",
+      "name": "Sashimi",
+      "food101_class": "sashimi",
+      "kcal_per_100g": 160,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.95
+    },
+    {
+      "id": "scallops",
+      "name": "Scallops",
+      "food101_class": "scallops",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "seaweed_salad",
+      "name": "Seaweed Salad",
+      "food101_class": "seaweed_salad",
+      "kcal_per_100g": 95,
+      "standard_serving_grams": 150,
+      "density_g_per_cm3": 0.35
+    },
+    {
+      "id": "shrimp_and_grits",
+      "name": "Shrimp And Grits",
+      "food101_class": "shrimp_and_grits",
+      "kcal_per_100g": 230,
+      "standard_serving_grams": 190,
+      "density_g_per_cm3": 0.8
+    },
+    {
+      "id": "spaghetti_bolognese",
+      "name": "Spaghetti Bolognese",
+      "food101_class": "spaghetti_bolognese",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "spaghetti_carbonara",
+      "name": "Spaghetti Carbonara",
+      "food101_class": "spaghetti_carbonara",
+      "kcal_per_100g": 180,
+      "standard_serving_grams": 220,
+      "density_g_per_cm3": 0.7
+    },
+    {
+      "id": "spring_rolls",
+      "name": "Spring Rolls",
+      "food101_class": "spring_rolls",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "steak",
+      "name": "Steak",
+      "food101_class": "steak",
+      "kcal_per_100g": 240,
+      "standard_serving_grams": 170,
+      "density_g_per_cm3": 1.05
+    },
+    {
+      "id": "strawberry_shortcake",
+      "name": "Strawberry Shortcake",
+      "food101_class": "strawberry_shortcake",
+      "kcal_per_100g": 380,
+      "standard_serving_grams": 120,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "food101_class": "sushi",
+      "kcal_per_100g": 160,
+      "standard_serving_grams": 180,
+      "density_g_per_cm3": 0.95
+    },
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "food101_class": "tacos",
+      "kcal_per_100g": 280,
+      "standard_serving_grams": 200,
+      "density_g_per_cm3": 0.75
+    },
+    {
+      "id": "takoyaki",
+      "name": "Takoyaki",
+      "food101_class": "takoyaki",
+      "kcal_per_100g": 310,
+      "standard_serving_grams": 140,
+      "density_g_per_cm3": 0.45
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisu",
+      "food101_class": "tiramisu",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "tuna_tartare",
+      "name": "Tuna Tartare",
+      "food101_class": "tuna_tartare",
+      "kcal_per_100g": 340,
+      "standard_serving_grams": 110,
+      "density_g_per_cm3": 0.55
+    },
+    {
+      "id": "waffles",
+      "name": "Waffles",
+      "food101_class": "waffles",
+      "kcal_per_100g": 300,
+      "standard_serving_grams": 130,
+      "density_g_per_cm3": 0.5
+    }
+  ],
+  "algorithm_params": {
+    "detection_mode": "food101",
+    "image_fill_ratio_for_one_serving": 0.55,
+    "plate_fill_ratio_for_one_serving": 0.55,
+    "min_servings": 0.15,
+    "max_servings": 2.5,
+    "assumed_height_cm": 2.0
+  }
+}

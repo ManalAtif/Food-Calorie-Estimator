@@ -1,0 +1,30 @@
+{
+  "foods": [
+    {"id": "apple", "name": "Apple", "kcal_per_100g": 52, "standard_serving_grams": 182, "density_g_per_cm3": 0.85},
+    {"id": "banana", "name": "Banana", "kcal_per_100g": 89, "standard_serving_grams": 118, "density_g_per_cm3": 0.94},
+    {"id": "rice_white", "name": "White Rice (cooked)", "kcal_per_100g": 130, "standard_serving_grams": 158, "density_g_per_cm3": 0.75},
+    {"id": "bread", "name": "Bread (white)", "kcal_per_100g": 265, "standard_serving_grams": 32, "density_g_per_cm3": 0.35},
+    {"id": "chicken_grilled", "name": "Chicken Breast (grilled)", "kcal_per_100g": 165, "standard_serving_grams": 120, "density_g_per_cm3": 1.05},
+    {"id": "egg_boiled", "name": "Egg (boiled)", "kcal_per_100g": 155, "standard_serving_grams": 50, "density_g_per_cm3": 1.03},
+    {"id": "pasta", "name": "Pasta (cooked)", "kcal_per_100g": 131, "standard_serving_grams": 140, "density_g_per_cm3": 0.70},
+    {"id": "salad_mixed", "name": "Mixed Salad", "kcal_per_100g": 20, "standard_serving_grams": 85, "density_g_per_cm3": 0.25},
+    {"id": "pizza_slice", "name": "Pizza (cheese slice)", "kcal_per_100g": 266, "standard_serving_grams": 107, "density_g_per_cm3": 0.55},
+    {"id": "burger", "name": "Hamburger", "kcal_per_100g": 295, "standard_serving_grams": 200, "density_g_per_cm3": 0.80},
+    {"id": "fries", "name": "French Fries", "kcal_per_100g": 312, "standard_serving_grams": 117, "density_g_per_cm3": 0.45},
+    {"id": "yogurt", "name": "Yogurt (plain)", "kcal_per_100g": 59, "standard_serving_grams": 245, "density_g_per_cm3": 1.04},
+    {"id": "milk", "name": "Milk (whole)", "kcal_per_100g": 61, "standard_serving_grams": 244, "density_g_per_cm3": 1.03},
+    {"id": "orange", "name": "Orange", "kcal_per_100g": 47, "standard_serving_grams": 131, "density_g_per_cm3": 0.90},
+    {"id": "broccoli", "name": "Broccoli (steamed)", "kcal_per_100g": 35, "standard_serving_grams": 91, "density_g_per_cm3": 0.40},
+    {"id": "salmon", "name": "Salmon (baked)", "kcal_per_100g": 208, "standard_serving_grams": 154, "density_g_per_cm3": 1.06},
+    {"id": "cheese_cheddar", "name": "Cheddar Cheese", "kcal_per_100g": 403, "standard_serving_grams": 28, "density_g_per_cm3": 1.15},
+    {"id": "oatmeal", "name": "Oatmeal (cooked)", "kcal_per_100g": 71, "standard_serving_grams": 234, "density_g_per_cm3": 0.85},
+    {"id": "peanut_butter", "name": "Peanut Butter", "kcal_per_100g": 588, "standard_serving_grams": 32, "density_g_per_cm3": 1.10},
+    {"id": "coffee_black", "name": "Coffee (black)", "kcal_per_100g": 1, "standard_serving_grams": 240, "density_g_per_cm3": 1.00}
+  ],
+  "algorithm_params": {
+    "plate_fill_ratio_for_one_serving": 0.65,
+    "min_servings": 0.15,
+    "max_servings": 2.5,
+    "assumed_height_cm": 2.0
+  }
+}
